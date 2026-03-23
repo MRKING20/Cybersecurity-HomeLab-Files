@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Tech S | Secure Access</title>
+
+<style>
+:root {
+    --brand-primary: #ff1a1a;
+    --brand-dark: #0b0b0f;
+    --brand-panel: #111116;
+    --input-bg: #1a1a22;
+    --text-light: #e5e7eb;
+    --text-muted: #9ca3af;
+}
+
+body {
+    margin: 0;
+    font-family: 'Inter', sans-serif;
+    background: radial-gradient(circle at top left, #1a0000, #000000 60%);
+    display: flex;
+    height: 100vh;
+    overflow: hidden;
+    color: var(--text-light);
+}
+
+/* LEFT PANEL */
+.brand-panel {
+    flex: 1.2;
+    background: linear-gradient(160deg, #0a0a0f, #140000);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 60px;
+    position: relative;
+    box-shadow: inset -1px 0 0 rgba(255,0,0,0.1);
+}
+
+.brand-panel::after {
+    content: "S";
+    position: absolute;
+    right: -40px;
+    bottom: -60px;
+    font-size: 35rem;
+    font-weight: 900;
+    color: rgba(255, 0, 0, 0.03);
+}
+
+.brand-panel h2 {
+    font-size: 2.5rem;
+    color: var(--brand-primary);
+    margin: 0;
+    letter-spacing: -1px;
+}
+
+.brand-panel p {
+    color: var(--text-muted);
+    max-width: 400px;
+    line-height: 1.6;
+}
+
+/* LOGIN PANEL */
+.login-panel {
+    flex: 1;
+    background: #0e0e13;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px;
+}
+
+.form-container {
+    width: 100%;
+    max-width: 400px;
+}
+
+/* LOGO */
+.logo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.logo img {
+    width: 160px;
+    filter: drop-shadow(0 0 12px rgba(255,0,0,0.6));
+}
+
+/* TITLES */
+h1 {
+    font-size: 1.6rem;
+    margin-bottom: 6px;
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+    font-size: 0.9rem;
+    color: var(--text-muted);
+    margin-bottom: 30px;
+}
+
+/* FORM */
+.field {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    font-size: 0.8rem;
+    margin-bottom: 6px;
+    color: #ccc;
+}
+
+input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 6px;
+    border: 1px solid #222;
+    background: var(--input-bg);
+    color: white;
+    font-size: 0.95rem;
+    transition: all 0.2s ease;
+}
+
+input:focus {
+    outline: none;
+    border-color: var(--brand-primary);
+    box-shadow: 0 0 0 3px rgba(255, 0, 0, 0.2);
+}
+
+/* ROW */
+.row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 0.8rem;
+    margin-bottom: 24px;
+}
+
+.forgot-pass {
+    color: var(--brand-primary);
+    text-decoration: none;
+}
+
+.forgot-pass:hover {
+    text-decoration: underline;
+}
+
+/* BUTTON */
+button {
+    width: 100%;
+    padding: 14px;
+    border-radius: 6px;
+    border: none;
+    font-weight: 600;
+    font-size: 1rem;
+    background: linear-gradient(90deg, #990000, #ff1a1a);
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s ease;
+}
+
+button:hover {
+    box-shadow: 0 0 15px rgba(255,0,0,0.5);
+    transform: translateY(-1px);
+}
+
+button:active {
+    transform: scale(0.98);
+}
+
+/* FOOTER */
+.legal {
+    margin-top: 40px;
+    font-size: 0.7rem;
+    text-align: center;
+    color: #666;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+    .brand-panel {
+        display: none;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="brand-panel">
+    <h2>Tech S</h2>
+    <p>
+        Offensive security. Financial intelligence. Digital resilience.
+        Enterprise-grade cybersecurity infrastructure.
+    </p>
+</div>
+
+<div class="login-panel">
+    <div class="form-container">
+
+        <div class="logo">
+            <!-- Replace with your new logo file -->
+            <img src="techs.png" alt="Tech S Logo">
+        </div>
+
+        <h1>Secure System Access</h1>
+        <p class="subtitle">
+            Please verify your username and password to access Tech S infrastructure.
+        </p>
+
+        <form method="POST" action="process.php">
+
+            <div class="field">
+                <label>Enterprise Username</label>
+                <input type="text" name="username" placeholder="Username@tech-s.com" required>
+            </div>
+
+            <div class="field">
+                <label>Security Password</label>
+                <input type="password" name="password" placeholder="••••••••" required>
+            </div>
+
+            <button type="submit">Verify</button>
+        </form>
+
+        <div class="legal">
+            © 2026 Tech S Systems Inc. <br>
+            Unauthorized access will be monitored and prosecuted.
+        </div>
+
+    </div>
+</div>
+
+</body>
+</html>
